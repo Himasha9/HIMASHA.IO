@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himasha Gunasena - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            text-align: center;
+            margin: 10px;
+        }
+        
+        .education-item, .work-item, .certificate-item {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            position: relative;
+        }
+        
+        li:before {
+            content: "▸";
+            color: #667eea;
+            position: absolute;
+            left: -15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #764ba2;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-info {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+<img src="https://i.ibb.co/profile.jpg" alt="Himasha Gunasena" class="profile-img">
+      <h1>Himasha Gunasena</h1>
+            <p class="subtitle">Biotechnology Undergraduate | Aspiring Forensic Scientist</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a motivated Biotechnology undergraduate with a strong passion for forensic science and its real-world applications. With a keen interest in research, laboratory techniques, and analytical problem-solving, I am committed to building a career as a skilled Forensic Science Technician. I continuously strive to expand my knowledge in biotechnology and forensic methodologies while developing the precision and critical thinking skills required in this field.</p>
+        </section>
+
+        <!-- Contact Details -->
+        <section id="contact">
+            <h2>Contact Details</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Phone:</strong> 0758961454
+                </div>
+                <div class="contact-item">
+                    <strong>Email:</strong> gunasenahimasha88.com
+                </div>
+                <div class="contact-item">
+                    <strong>Address:</strong> Kokunrawa, Pitakumbura, Biblie
+                </div>
+            </div>
+        </section>
+
+        <!-- Educational Qualifications -->
+        <section id="education">
+            <h2>Educational Qualifications</h2>
+            <div class="education-item">
+                <h3>BSC(Hons) in Biotechnology | 2025</h3>
+                <p>Sri Lanka Institute of Information Technology</p>
+            </div>
+            <div class="education-item">
+                <h3>G.C.E. Advanced Level (2023)</h3>
+                <p>Subjects: Biology, Physics, Chemistry</p>
+            </div>
+            <div class="education-item">
+                <h3>G.C.E. Ordinary Level</h3>
+                <p>Subjects: English, Sinhala, Buddhism, Tamil, Health & Physical Education, History, Science, Mathematics, Sinhala Literature</p>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <section id="work">
+            <h2>Work Experience</h2>
+            <div class="work-item">
+                <h3>Laboratory Technician | Durdans Hospital (2023 - 2025)</h3>
+                <p>Gained hands-on experience in clinical laboratory techniques, including sample preparation, analysis, and reporting. Assisted in maintaining laboratory equipment, ensuring accuracy, reliability, and compliance with safety standards while supporting the hospital's diagnostic services.</p>
+            </div>
+            <div class="work-item">
+                <h3>Volunteer | Asiri Hospital (6 months)</h3>
+                <p>Assisted healthcare professionals with routine laboratory and clinical tasks while gaining exposure to hospital operations. Supported patient care services, maintained accurate records, and ensured adherence to safety and hygiene standards.</p>
+            </div>
+        </section>
+
+        <!-- Professional Qualifications -->
+        <section id="qualifications">
+            <h2>Professional Qualifications</h2>
+            <div class="certificate-item">
+                <h3>Diploma in Medical Laboratory Technology (2023)</h3>
+                <p>Lanka Hospital - Academy of Health Science</p>
+            </div>
+            <div class="certificate-item">
+                <h3>Certificate in Laboratory Safety and Good Laboratory Practices (2024)</h3>
+                <p>World Health Organization (WHO)</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>DNA Analysis</li>
+                        <li>Chromatography</li>
+                        <li>Microscopy</li>
+                        <li>Evidence Handling</li>
+                        <li>Laboratory Techniques</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Analytical Skills</h3>
+                    <ul>
+                        <li>Problem Solving</li>
+                        <li>Data Interpretation</li>
+                        <li>Critical Thinking</li>
+                        <li>Methodical Documentation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Time Management</li>
+                        <li>Leadership</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>Successfully completed a 6-month volunteer program at Asiri Hospital</li>
+                <li>Contributed to accurate sample analysis and reporting at Durdans Hospital</li>
+                <li>Participated in forensic science workshops</li>
+                <li>Recognized for academic excellence in Biotechnology coursework</li>
+            </ul>
+        </section>
+
+        <!-- Hobbies -->
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Participating in science workshops and seminars</li>
+                <li>Community health awareness programs</li>
+                <li>Academic competitions and science fairs</li>
+                <li>Biotechnology research and reading</li>
+            </ul>
+        </section>
+
+        <!-- Download Resume -->
+        <section id="resume">
+            <h2>Download Resume</h2>
+            <p>Download my complete resume in PDF format:</p>
+            <a href="HS25200013_Gunasena_Resume.pdf" class="btn" download>Download PDF Resume</a>
+        </section>
+
+        <!-- References -->
+        <section id="references">
+            <h2>References</h2>
+            <div class="reference-item">
+                <h3>Amila Gunathilake</h3>
+                <p>Durdans Hospital Director</p>
+                <p>Phone: 0785996345 | Email: amilahealth68@gmail.com</p>
+            </div>
+            <div class="reference-item">
+                <h3>H.B.Abegunawardhana</h3>
+                <p>Lanka Hospital Chairman</p>
+                <p>Phone: 0788958961 | Email: abegunawardhana11@gmail.com</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Himasha Gunasena. All rights reserved.</p>
+            <p>Portfolio Website for SC1172 - Introduction to Information Technology</p>
+        </div>
+    </footer>
+</body>
+</html>
